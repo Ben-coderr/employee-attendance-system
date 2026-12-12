@@ -1,0 +1,38 @@
+{
+  "name": "attendance-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "typecheck": "tsc -p tsconfig.json",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mantine/charts": "^9.9.1",
+    "@mantine/core": "^9.9.1",
+    "@mantine/dates": "^9.9.1",
+    "@mantine/form": "^9.9.1",
+    "@mantine/hooks": "^9.9.1",
+    "@mantine/modals": "^9.9.1",
+    "@mantine/notifications": "^9.9.1",
+    "@tabler/icons-react": "^3.57.0",
+    "axios": "^1.22.0",
+    "dayjs": "^1.11.23",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "postcss": "^8.5.35",
+    "postcss-preset-mantine": "^1.18.0",
+    "postcss-simple-vars": "^7.0.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

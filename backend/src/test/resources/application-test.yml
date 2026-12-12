@@ -1,0 +1,26 @@
+# Test profile: a dedicated MySQL database (never the real one). Override with TEST_DB_URL / TEST_DB_USER / TEST_DB_PASSWORD.
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:mysql://127.0.0.1:3307/attendance_test?useSSL=false&allowPublicKeyRetrieval=true}
+    username: ${TEST_DB_USER:attendance_app}
+    password: ${TEST_DB_PASSWORD:dev-only-password}
+  flyway:
+    clean-disabled: false
+
+app:
+  data-key: MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=   # test-only key (32 bytes), never used outside tests
+  dataset:
+    initial-file: ../data/Attendance_Dataset.xlsx   # the real course dataset, imported once per test run
+  demo:
+    create-accounts: true
+    initial-password: TestPass2026
+    force-password-change: false
+  socket:
+    port: 0                 # random free port in tests
+    bind-address: 127.0.0.1
+  security:
+    bcrypt-strength: 4
+    remember-me-key: test-only-remember-me-key
+    admin-initial-password: ItTest2026x
+  day-close:
+    initial-delay-ms: 3600000

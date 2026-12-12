@@ -1,0 +1,61 @@
+:root {
+  --app-bg: #f6f8fb;
+}
+[data-mantine-color-scheme='dark'] {
+  --app-bg: var(--mantine-color-dark-8);
+}
+body {
+  background: var(--app-bg);
+}
+.sort-th {
+  width: 100%;
+}
+.stat-card.clickable {
+  transition: box-shadow 120ms ease, transform 120ms ease;
+}
+.stat-card.clickable:hover {
+  box-shadow: var(--mantine-shadow-md);
+  transform: translateY(-1px);
+}
+.notif-row:hover {
+  background: var(--mantine-color-gray-0);
+}
+.side-link {
+  border-radius: var(--mantine-radius-md);
+  margin-bottom: 2px;
+}
+.user-btn {
+  padding: 4px 6px;
+  border-radius: var(--mantine-radius-md);
+}
+.user-btn:hover {
+  background: var(--mantine-color-gray-0);
+}
+.login-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b3d91 0%, #1c64f2 55%, #3f83f8 100%);
+}
+.clickable-row {
+  cursor: pointer;
+}
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+}
+.clock {
+  font-variant-numeric: tabular-nums;
+}
+.mantine-Badge-root {
+  flex-shrink: 0;
+  overflow: visible;
+}
+.mantine-Badge-label {
+  overflow: visible;
+}
+.mantine-Table-td {
+  white-space: nowrap;
+}
+.mantine-Table-td.wrap,
+.mantine-Table-td[style*='max-width'] {
+  white-space: normal;
+}

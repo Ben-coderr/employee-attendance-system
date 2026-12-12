@@ -1,0 +1,27 @@
+# build output
+target/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# local configuration and secrets (copy .env.example)
+.env
+.env.*
+!.env.example
+
+# runtime / logs
+*.log
+data/runtime/
+prototypes/*/data/runtime/
+
+# OS / editors / Office lock files
+.DS_Store
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+~$*
+
+# python
+__pycache__/
+*.pyc

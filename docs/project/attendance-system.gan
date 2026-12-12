@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Employee Attendance Management System" company="Project Management in Data Science" webLink="" view-date="2026-12-07" view-index="0" gantt-divider-location="420" resource-divider-location="300" version="3.2" locale="en_US">
+<description><![CDATA[Remaining work from the working prototype (M0, 11 Dec 2026) to the go-live decision (30 Dec 2026). Deadline: 1 Jan 2027. Allocation of owners is a proposal.]]></description>
+<view zooming-state="default:2" id="gantt-chart"/>
+<view id="resource-table"/>
+<calendars><day-types><day-type id="0"/><day-type id="1"/><default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/><only-show-weekends value="false"/><overriden-day-types/><days/></day-types></calendars>
+<tasks empty-milestones="true">
+<task id="0" name="M0 Working prototype + 76 passing tests" color="#1f2937" meeting="true" start="2026-12-11" duration="0" complete="100" expand="true"><depend id="1" type="2" difference="0" hardness="Strong"/><depend id="2" type="2" difference="0" hardness="Strong"/><depend id="3" type="2" difference="0" hardness="Strong"/><depend id="4" type="2" difference="0" hardness="Strong"/><depend id="5" type="2" difference="0" hardness="Strong"/></task>
+<task id="1" name="T01 Frontend completion &amp; UI review" color="#d97706" meeting="false" start="2026-12-14" duration="2" complete="0" expand="true"><depend id="6" type="2" difference="0" hardness="Strong"/></task>
+<task id="2" name="T02 Backend walkthrough: security, rules, corrections" color="#059669" meeting="false" start="2026-12-14" duration="3" complete="0" expand="true"><depend id="6" type="2" difference="0" hardness="Strong"/></task>
+<task id="3" name="T03 Database, import &amp; data-quality review" color="#7c3aed" meeting="false" start="2026-12-14" duration="2" complete="0" expand="true"><depend id="6" type="2" difference="0" hardness="Strong"/></task>
+<task id="4" name="T04 TCP / Observer review, load test" color="#e11d48" meeting="false" start="2026-12-14" duration="3" complete="0" expand="true"><depend id="6" type="2" difference="0" hardness="Strong"/></task>
+<task id="5" name="T05 Documentation review, final report" color="#2563eb" meeting="false" start="2026-12-14" duration="5" complete="0" expand="true"></task>
+<task id="6" name="T06 Integration test on 2 LAN computers" color="#e11d48" meeting="false" start="2026-12-17" duration="2" complete="0" expand="true"><depend id="7" type="2" difference="0" hardness="Strong"/></task>
+<task id="7" name="T07 Pilot on the company LAN (1 department)" color="#7c3aed" meeting="false" start="2026-12-21" duration="4" complete="0" expand="true"><depend id="8" type="2" difference="0" hardness="Strong"/><depend id="9" type="2" difference="0" hardness="Strong"/></task>
+<task id="8" name="T08 Fixes from the pilot" color="#059669" meeting="false" start="2026-12-24" duration="3" complete="0" expand="true"><depend id="10" type="2" difference="0" hardness="Strong"/></task>
+<task id="9" name="T09 User training (manual walkthrough)" color="#d97706" meeting="false" start="2026-12-24" duration="3" complete="0" expand="true"><depend id="10" type="2" difference="0" hardness="Strong"/></task>
+<task id="10" name="T10 Presentation rehearsal" color="#2563eb" meeting="false" start="2026-12-28" duration="2" complete="0" expand="true"><depend id="11" type="2" difference="0" hardness="Strong"/></task>
+<task id="11" name="T11 Final presentation &amp; go-live decision" color="#2563eb" meeting="false" start="2026-12-30" duration="1" complete="0" expand="true"></task>
+</tasks>
+<resources>
+<resource id="0" name="Abdenour Benkorich (PM)" function="Default:0" contacts="" phone=""/>
+<resource id="1" name="Mohamed Bessafi" function="Default:0" contacts="" phone=""/>
+<resource id="2" name="Youcef Belkalai" function="Default:0" contacts="" phone=""/>
+<resource id="3" name="Abdelkrim Fatis" function="Default:0" contacts="" phone=""/>
+<resource id="4" name="Abderrahman Belkhoudia" function="Default:0" contacts="" phone=""/>
+</resources>
+<allocations>
+<allocation task-id="1" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="2" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="3" resource-id="3" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="4" resource-id="4" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="5" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="6" resource-id="4" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="7" resource-id="3" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="8" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="9" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="10" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+<allocation task-id="11" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+</allocations>
+<vacations/><previous/><roles roleset-name="Default"/>
+</project>
