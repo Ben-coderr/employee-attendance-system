@@ -22,8 +22,8 @@ import {
 } from '@mantine/core';
 import { useDisclosure, useHotkeys, useLocalStorage, useMediaQuery } from '@mantine/hooks';
 import {
-  IconLayoutSidebarLeftCollapse,
-  IconLayoutSidebarLeftExpand,
+  IconChevronLeft,
+  IconChevronRight,
   IconBeach,
   IconBell,
   IconBuilding,
@@ -277,11 +277,6 @@ export function AppLayout() {
         <Group h="100%" px="md" justify="space-between" wrap="nowrap">
           <Group gap="sm" wrap="nowrap">
             <Burger opened={opened} onClick={toggle} hiddenFrom="sm" size="sm" aria-label="Toggle navigation" />
-            <Tooltip label={`${collapsed ? 'Expand' : 'Collapse'} sidebar (Ctrl/⌘ + B)`}>
-              <ActionIcon variant="subtle" color="gray" size="lg" onClick={toggleSidebar} visibleFrom="sm" aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}>
-                {collapsed ? <IconLayoutSidebarLeftExpand size={22} stroke={1.6} /> : <IconLayoutSidebarLeftCollapse size={22} stroke={1.6} />}
-              </ActionIcon>
-            </Tooltip>
             <UnstyledButton component={RouterLink} to="/" aria-label="Home">
               <Box hiddenFrom="xs">
                 <Logo size={34} compact />
@@ -344,7 +339,20 @@ export function AppLayout() {
         </Group>
       </AppShell.Header>
 
-      <AppShell.Navbar p={mini ? 10 : 'sm'}>
+      <AppShell.Navbar p={mini ? 10 : 'sm'} style={{ overflow: 'visible' }}>
+        <Tooltip label={`${collapsed ? 'Expand' : 'Collapse'} sidebar (Ctrl/⌘ + B)`} position="right" withArrow offset={8}>
+          <ActionIcon
+            className="sidebar-toggle"
+            visibleFrom="sm"
+            variant="default"
+            radius="xl"
+            size={26}
+            onClick={toggleSidebar}
+            aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+          >
+            {collapsed ? <IconChevronRight size={15} stroke={2} /> : <IconChevronLeft size={15} stroke={2} />}
+          </ActionIcon>
+        </Tooltip>
         <AppShell.Section grow component={ScrollArea}>
           <Stack gap={0}>
             {me.employeeId && section('Me', MY_ITEMS)}
@@ -356,24 +364,17 @@ export function AppLayout() {
         <AppShell.Section>
           <Divider mb="xs" />
           {mini ? (
-            <Tooltip label="Expand sidebar (Ctrl/⌘ + B)" position="right" withArrow offset={12}>
-              <ActionIcon variant="subtle" color="gray" size="lg" mx="auto" display="flex" onClick={toggleSidebar} aria-label="Expand sidebar">
-                <IconLayoutSidebarLeftExpand size={20} stroke={1.6} />
-              </ActionIcon>
+            <Tooltip label={`Signed in as ${ROLE_LABELS[me.role]}`} position="right" withArrow offset={12}>
+              <Box mx="auto" w="fit-content" py={4}>
+                <IconChartBar size={16} color="var(--mantine-color-dimmed)" />
+              </Box>
             </Tooltip>
           ) : (
-            <Group gap="xs" px="xs" wrap="nowrap" justify="space-between">
-              <Group gap="xs" wrap="nowrap">
-                <IconChartBar size={16} color="var(--mantine-color-dimmed)" />
-                <Text size="xs" c="dimmed">
-                  Signed in as {ROLE_LABELS[me.role]}
-                </Text>
-              </Group>
-              <Tooltip label="Collapse sidebar (Ctrl/⌘ + B)">
-                <ActionIcon variant="subtle" color="gray" size="sm" onClick={toggleSidebar} visibleFrom="sm" aria-label="Collapse sidebar">
-                  <IconLayoutSidebarLeftCollapse size={16} stroke={1.6} />
-                </ActionIcon>
-              </Tooltip>
+            <Group gap="xs" px="xs" wrap="nowrap">
+              <IconChartBar size={16} color="var(--mantine-color-dimmed)" />
+              <Text size="xs" c="dimmed">
+                Signed in as {ROLE_LABELS[me.role]}
+              </Text>
             </Group>
           )}
         </AppShell.Section>

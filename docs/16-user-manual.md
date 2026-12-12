@@ -14,8 +14,8 @@ Firefox. The menu on the left shows only the pages your role may use.
 
 ![Forced password change](screenshots/36-forced-change-password.png)
 
-**Navigation.** The menu on the left shows only the pages your role may open. On a computer, the button at the top left
-of the header (or **Ctrl + B**, **⌘ + B** on a Mac) shrinks the menu to icons and gives more room to tables and
+**Navigation.** The menu on the left shows only the pages your role may open. On a computer, the small round button on the
+right edge of the menu (or **Ctrl + B**, **⌘ + B** on a Mac) shrinks the menu to icons and gives more room to tables and
 charts; hover an icon to see its name. The choice is remembered on that computer. On a phone, the menu opens with the
 ☰ button.
 

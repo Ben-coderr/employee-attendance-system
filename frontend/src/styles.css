@@ -70,3 +70,12 @@ body {
 .mantine-Table-td[style*='max-width'] {
   white-space: normal;
 }
+
+/* collapse button centred on the sidebar's right border */
+.sidebar-toggle {
+  position: absolute;
+  top: 22px;
+  right: -13px;
+  z-index: 200;
+  box-shadow: var(--mantine-shadow-xs);
+}
