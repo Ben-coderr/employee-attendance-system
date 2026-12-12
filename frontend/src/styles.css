@@ -24,6 +24,17 @@ body {
   border-radius: var(--mantine-radius-md);
   margin-bottom: 2px;
 }
+.side-link-mini {
+  justify-content: center;
+  padding-inline: 0;
+  height: 40px;
+}
+.side-link-mini .mantine-NavLink-section {
+  margin-inline-end: 0;
+}
+.side-link-mini .mantine-NavLink-body {
+  display: none;
+}
 .user-btn {
   padding: 4px 6px;
   border-radius: var(--mantine-radius-md);

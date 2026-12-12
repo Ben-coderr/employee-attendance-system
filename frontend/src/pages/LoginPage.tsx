@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Navigate, useNavigate, useSearchParams } from 'react-router-dom';
-import { Alert, Box, Button, Center, Checkbox, Paper, PasswordInput, Stack, Text, TextInput, ThemeIcon, Title } from '@mantine/core';
+import { Alert, Box, Button, Center, Checkbox, Paper, PasswordInput, Stack, Text, TextInput, Title } from '@mantine/core';
 import { useForm } from '@mantine/form';
-import { IconAlertCircle, IconClockHour4, IconLock } from '@tabler/icons-react';
+import { IconAlertCircle, IconLock } from '@tabler/icons-react';
+import { LogoMark } from '../components/Logo';
 import { useAuth } from '../auth/AuthContext';
 import { landingFor } from '../auth/roles';
 import { toApiError } from '../api/client';
@@ -48,9 +49,9 @@ export default function LoginPage() {
       <Center mih="100vh" p="md">
         <Stack w="100%" maw={420} gap="lg">
           <Stack align="center" gap={6}>
-            <ThemeIcon size={60} radius="xl" color="blue" variant="white">
-              <IconClockHour4 size={34} />
-            </ThemeIcon>
+            <Box style={{ borderRadius: 20, boxShadow: '0 10px 30px rgba(0,0,0,.25)' }}>
+              <LogoMark size={68} onDark />
+            </Box>
             <Title order={1} c="white" ta="center" fz={28}>
               Pointage — Employee Attendance
             </Title>
