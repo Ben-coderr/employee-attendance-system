@@ -49,9 +49,7 @@ export default function LoginPage() {
       <Center mih="100vh" p="md">
         <Stack w="100%" maw={420} gap="lg">
           <Stack align="center" gap={6}>
-            <Box style={{ borderRadius: 20, boxShadow: '0 10px 30px rgba(0,0,0,.25)' }}>
-              <LogoMark size={68} onDark />
-            </Box>
+            <LogoMark size={72} onDark />
             <Title order={1} c="white" ta="center" fz={28}>
               Pointage — Employee Attendance
             </Title>

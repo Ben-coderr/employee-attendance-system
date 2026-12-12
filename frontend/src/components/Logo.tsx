@@ -1,16 +1,15 @@
 import { Box, Group, Text } from '@mantine/core';
 
 /**
- * Pointage brand mark: a flat tile with a day ring (clock) and a check (presence confirmed).
- * Same drawing as public/favicon.svg and the PWA icons.
+ * Pointage brand mark: a day ring with a check mark breaking out of it (presence confirmed).
+ * Flat, one colour, transparent background. Same drawing as public/favicon.svg and the PWA icons.
  */
 export function LogoMark({ size = 36, onDark = false }: { size?: number; onDark?: boolean }) {
-  const fg = onDark ? '#1c64f2' : '#ffffff';
+  const c = onDark ? '#ffffff' : '#1c64f2';
   return (
-    <svg width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="Pointage" style={{ flex: 'none', display: 'block' }}>
-      <rect width="64" height="64" rx="16" fill={onDark ? '#ffffff' : '#1c64f2'} />
-      <path d="M48.91 25.84 A18 18 0 1 1 35.13 14.27" fill="none" stroke={fg} strokeWidth="5" strokeLinecap="round" />
-      <path d="M23.5 32.5 L29.5 38.5 L41.5 25.5" fill="none" stroke={fg} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    <svg width={size} height={size} viewBox="4 8 52 52" role="img" aria-label="Pointage" style={{ flex: 'none', display: 'block' }}>
+      <path d="M49.70 30.53 A20 20 0 1 1 37.49 15.46" fill="none" stroke={c} strokeWidth="6" strokeLinecap="round" />
+      <path d="M21 33.5 L28.5 41 L50 16" fill="none" stroke={c} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
