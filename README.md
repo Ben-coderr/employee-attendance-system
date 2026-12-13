@@ -127,6 +127,14 @@ cd backend && mvn test
 
 The tests are mostly integration tests. They use a real MySQL test database built by the Flyway migrations, import the real dataset, and use a controllable clock. The test run empties `attendance_test` each time. Results are in [docs/testing/test-report.md](docs/testing/test-report.md).
 
+## Online demo
+
+A demo copy runs at **https://pointage-attendance.vercel.app**. The website is on Vercel, and the Java server and MySQL are on Railway. The server image is built from the [Dockerfile](Dockerfile), and [frontend/vercel.json](frontend/vercel.json) sends `/api` calls to it.
+
+- It is for the presentation only. The real installation is on the company server, because constraint C1 says no cloud hosting.
+- Its passwords are not the local ones and are not published here. Ask the team for them.
+- Some features are turned off. The TCP server can't be reached, and the office network and workstation rules are off so visitors can try a check-in.
+
 ## Course coverage
 
 | Course work | Where |
